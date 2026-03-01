@@ -1,0 +1,50 @@
+sprint: 1
+sprint_goal: "Foundation & Authentication — monorepo, DB schema, JWT auth, RBAC, reference data"
+sprint_start: 2026-02-28
+sprint_end: 2026-03-13
+
+development_status:
+  # Epic 1: Foundation & Authentication
+  1-1-project-scaffold: complete
+  1-2-database-schema: complete
+  1-3-reference-data-seeding: complete
+  1-4-jwt-authentication-rbac: complete
+  1-5-user-management-api: complete
+
+  # Epic 2: Manajemen Wajib Pajak
+  2-1-pendaftaran-wp-baru: complete
+  2-2-pencarian-tampilan-wp: complete
+  2-3-update-profil-wp: complete
+  2-4-manajemen-status-wp: complete
+  2-5-soft-delete-wp: complete
+
+  # Epic 3: Pendataan Objek Pajak
+  3-1-pendaftaran-objek-gps: not-started
+  3-2-upload-foto-objek: not-started
+  3-3-detail-pbjt: not-started
+  3-4-update-status-objek: not-started
+  3-5-filter-daftar-objek: not-started
+
+  # Epic 4: Peta & Visualisasi
+  4-1-peta-interaktif-pin: not-started
+  4-2-filter-peta-cluster: not-started
+  4-3-coverage-statistics: not-started
+  4-4-batas-wilayah-overlay: not-started
+
+  # Epic 5: Sinkronisasi Offline
+  5-1-offline-data-capture: not-started
+  5-2-sync-push: not-started
+  5-3-sync-pull: not-started
+  5-4-conflict-detection-resolution: not-started
+  5-5-conflict-review-ui: not-started
+
+  # Epic 6: Administrasi & Kualitas Data
+  6-1-dashboard-statistik: not-started
+  6-2-penugasan-wilayah: not-started
+  6-3-quality-check-flagging: not-started
+  6-4-conflict-review-dashboard: not-started
+
+  # Epic 7: Integrasi DJP (Phase 3)
+  7-1-upload-staging-djp: not-started
+  7-2-matching-wp-daerah-pusat: not-started
+  7-3-laporan-cross-reference: not-started

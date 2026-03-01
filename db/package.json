@@ -1,0 +1,20 @@
+{
+  "name": "@pendataan-wp/db",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "generate": "bunx drizzle-kit generate",
+    "push": "bunx drizzle-kit push",
+    "studio": "bunx drizzle-kit studio",
+    "seed": "bun run seeds/index.ts"
+  },
+  "dependencies": {
+    "drizzle-orm": "^0.30.10",
+    "postgres": "^3.4.4"
+  },
+  "devDependencies": {
+    "drizzle-kit": "^0.21.4",
+    "typescript": "^5.4.5"
+  }
+}

@@ -1,0 +1,22 @@
+services:
+  db:
+    image: postgis/postgis:16-3.4-alpine
+    container_name: pendataan-wp-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: pendataan_wp
+    ports:
+      - "5433:5432"
+    volumes:
+      - pendataan_wp_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d pendataan_wp"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+      start_period: 10s
+
+volumes:
+  pendataan_wp_data:

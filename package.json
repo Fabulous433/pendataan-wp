@@ -1,0 +1,17 @@
+{
+  "name": "pendataan-wp",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": ["apps/*", "db", "packages/*"],
+  "scripts": {
+    "dev:api": "bun run dev --filter=apps/api",
+    "dev:web": "bun run dev --filter=apps/web",
+    "build": "bun run build --filter=*",
+    "test": "bun test --filter=apps/api",
+    "typecheck": "bun run typecheck --filter=*",
+    "lint": "bun run lint --filter=*"
+  },
+  "engines": {
+    "bun": ">=1.1.0"
+  }
+}

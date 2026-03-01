@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mockup — Form Pendaftaran Wajib Pajak Baru</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      background: #f1f5f9;
+      color: #1e293b;
+      min-height: 100vh;
+      padding: 24px 16px;
+    }
+
+    /* ── TOP BAR ── */
+    .topbar {
+      background: #1e3a5f;
+      color: white;
+      padding: 12px 24px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      border-radius: 10px 10px 0 0;
+      margin-bottom: 0;
+    }
+    .topbar .logo { font-weight: 700; font-size: 15px; letter-spacing: .5px; }
+    .topbar .breadcrumb { font-size: 12px; color: #94a3b8; margin-left: auto; }
+    .topbar .breadcrumb span { color: #e2e8f0; }
+
+    /* ── PAGE WRAPPER ── */
+    .page {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+
+    /* ── CARD ── */
+    .card {
+      background: white;
+      border-radius: 0 0 12px 12px;
+      box-shadow: 0 4px 16px rgba(0,0,0,.08);
+      padding: 32px 36px 40px;
+    }
+
+    .card-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      margin-bottom: 28px;
+      padding-bottom: 20px;
+      border-bottom: 2px solid #e2e8f0;
+    }
+    .card-header h1 { font-size: 18px; font-weight: 700; color: #1e3a5f; }
+    .card-header p { font-size: 13px; color: #64748b; margin-top: 4px; }
+    .badge-auto {
+      background: #dbeafe;
+      color: #1d4ed8;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid #bfdbfe;
+      white-space: nowrap;
+    }
+
+    /* ── SECTION LABELS ── */
+    .section-label {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: #94a3b8;
+      margin: 24px 0 14px;
+    }
+    .section-label:first-of-type { margin-top: 0; }
+
+    /* ── JENIS WP TOGGLE ── */
+    .jenis-toggle {
+      display: flex;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    .jenis-card {
+      flex: 1;
+      border: 2px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 16px 20px;
+      cursor: pointer;
+      transition: all .15s;
+      position: relative;
+    }
+    .jenis-card.active-op {
+      border-color: #2563eb;
+      background: #eff6ff;
+    }
+    .jenis-card.active-bu {
+      border-color: #7c3aed;
+      background: #f5f3ff;
+    }
+    .jenis-card .jenis-code {
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: 1px;
+    }
+    .jenis-card.active-op .jenis-code { color: #2563eb; }
+    .jenis-card.active-bu .jenis-code { color: #7c3aed; }
+    .jenis-card .jenis-name {
+      font-size: 13px;
+      font-weight: 600;
+      margin-top: 4px;
+      color: #334155;
+    }
+    .jenis-card .jenis-desc {
+      font-size: 11px;
+      color: #64748b;
+      margin-top: 2px;
+    }
+    .jenis-check {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 11px;
+      color: white;
+    }
+    .active-op .jenis-check { background: #2563eb; }
+    .active-bu .jenis-check { background: #7c3aed; }
+
+    /* ── TIPE BADAN USAHA ── */
+    .tipe-row {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+    .tipe-chip {
+      flex: 1;
+      padding: 10px;
+      border: 2px solid #e2e8f0;
+      border-radius: 8px;
+      text-align: center;
+      cursor: pointer;
+      font-size: 13px;
+      font-weight: 600;
+      color: #64748b;
+    }
+    .tipe-chip.active {
+      border-color: #7c3aed;
+      background: #f5f3ff;
+      color: #7c3aed;
+    }
+    .tipe-chip .tipe-sub { font-size: 10px; font-weight: 400; color: #94a3b8; display: block; }
+
+    /* ── FORM GRID ── */
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+    .form-grid .full { grid-column: 1 / -1; }
+
+    /* ── FORM FIELD ── */
+    .field { display: flex; flex-direction: column; gap: 5px; }
+    .field label {
+      font-size: 12px;
+      font-weight: 600;
+      color: #475569;
+    }
+    .field label .req { color: #ef4444; margin-left: 2px; }
+    .field input, .field select, .field textarea {
+      padding: 9px 12px;
+      border: 1.5px solid #e2e8f0;
+      border-radius: 7px;
+      font-size: 14px;
+      color: #1e293b;
+      background: white;
+      outline: none;
+      transition: border-color .15s;
+    }
+    .field input:focus, .field select:focus, .field textarea:focus {
+      border-color: #2563eb;
+      box-shadow: 0 0 0 3px rgba(37,99,235,.1);
+    }
+    .field input.error { border-color: #ef4444; }
+    .field .hint { font-size: 11px; color: #94a3b8; }
+    .field .err-msg { font-size: 11px; color: #ef4444; }
+
+    /* ── NPWPD PREVIEW ── */
+    .npwpd-preview {
+      background: #f8fafc;
+      border: 1.5px dashed #cbd5e1;
+      border-radius: 8px;
+      padding: 14px 18px;
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .npwpd-preview .label { font-size: 11px; font-weight: 600; color: #94a3b8; text-transform: uppercase; letter-spacing: .5px; }
+    .npwpd-preview .value {
+      font-family: 'Courier New', monospace;
+      font-size: 20px;
+      font-weight: 700;
+      color: #bfdbfe;
+      letter-spacing: 2px;
+    }
+    .npwpd-preview .note { font-size: 11px; color: #94a3b8; margin-left: auto; font-style: italic; }
+
+    /* ── DIVIDER ── */
+    .divider {
+      border: none;
+      border-top: 1.5px solid #f1f5f9;
+      margin: 28px 0 0;
+    }
+
+    /* ── ACTIONS ── */
+    .actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-top: 28px;
+    }
+    .btn {
+      padding: 10px 24px;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      border: none;
+      transition: all .15s;
+    }
+    .btn-primary {
+      background: #1e3a5f;
+      color: white;
+    }
+    .btn-primary:hover { background: #1e40af; }
+    .btn-ghost {
+      background: transparent;
+      color: #64748b;
+      border: 1.5px solid #e2e8f0;
+    }
+    .btn-ghost:hover { background: #f8fafc; }
+
+    /* ── VALIDATION POPOVER (example) ── */
+    .validation-box {
+      background: #fef2f2;
+      border: 1.5px solid #fecaca;
+      border-radius: 8px;
+      padding: 12px 16px;
+      margin-bottom: 20px;
+      display: none;
+    }
+    .validation-box.show { display: block; }
+    .validation-box p { font-size: 12px; color: #b91c1c; font-weight: 600; margin-bottom: 6px; }
+    .validation-box ul { padding-left: 16px; }
+    .validation-box li { font-size: 12px; color: #b91c1c; margin: 2px 0; }
+
+    /* ── CONDITIONAL SECTION ── */
+    .section-op { }
+    .section-bu { }
+    .conditional-hint {
+      font-size: 12px;
+      color: #64748b;
+      background: #f8fafc;
+      border-left: 3px solid #e2e8f0;
+      padding: 8px 12px;
+      border-radius: 0 6px 6px 0;
+      margin-bottom: 16px;
+    }
+    .conditional-hint.op { border-color: #2563eb; background: #eff6ff; }
+    .conditional-hint.bu { border-color: #7c3aed; background: #f5f3ff; }
+
+    /* ── TABS for state examples ── */
+    .demo-bar {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 0;
+      padding: 12px 0 0;
+    }
+    .demo-tab {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 5px 14px;
+      border-radius: 6px 6px 0 0;
+      cursor: pointer;
+      background: #e2e8f0;
+      color: #64748b;
+      border: none;
+    }
+    .demo-tab.active { background: #1e3a5f; color: white; }
+  </style>
+</head>
+<body>
+
+<div class="page">
+
+  <div class="demo-bar">
+    <button class="demo-tab active" onclick="setMode('op')">State: Orang Pribadi (OP)</button>
+    <button class="demo-tab" onclick="setMode('bu')">State: Badan Usaha (BU)</button>
+    <button class="demo-tab" onclick="setMode('err')">State: Validasi Error</button>
+  </div>
+
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <div class="logo">🏛 BAPENDA OKU Selatan</div>
+    <div class="breadcrumb">Wajib Pajak &rsaquo; <span>Daftarkan WP Baru</span></div>
+  </div>
+
+  <!-- CARD -->
+  <div class="card">
+
+    <div class="card-header">
+      <div>
+        <h1>Pendaftaran Wajib Pajak Baru</h1>
+        <p>Lengkapi data di bawah sesuai jenis wajib pajak yang akan didaftarkan</p>
+      </div>
+      <span class="badge-auto">⚡ NPWPD auto-generate</span>
+    </div>
+
+    <!-- NPWPD PREVIEW -->
+    <div class="npwpd-preview">
+      <div>
+        <div class="label">NPWPD akan diterbitkan</div>
+        <div class="value" id="npwpd-prev">P1.01.____.__.__</div>
+      </div>
+      <div class="note">Nomor otomatis saat simpan</div>
+    </div>
+
+    <!-- VALIDASI ERROR BOX -->
+    <div class="validation-box" id="err-box">
+      <p>⚠ Harap perbaiki kesalahan berikut:</p>
+      <ul>
+        <li>NIK wajib diisi untuk Wajib Pajak Orang Pribadi</li>
+        <li>Format NIK harus 16 digit angka</li>
+      </ul>
+    </div>
+
+    <!-- ── JENIS WP ── -->
+    <div class="section-label">Jenis Wajib Pajak <span style="color:#ef4444">*</span></div>
+
+    <div class="jenis-toggle">
+      <div class="jenis-card active-op" id="card-op" onclick="setMode('op')">
+        <div class="jenis-check" id="check-op">✓</div>
+        <div class="jenis-code">OP</div>
+        <div class="jenis-name">Orang Pribadi</div>
+        <div class="jenis-desc">Individu pemilik / pengelola usaha</div>
+      </div>
+      <div class="jenis-card" id="card-bu" onclick="setMode('bu')">
+        <div class="jenis-check" id="check-bu" style="background:#e2e8f0;color:#94a3b8">○</div>
+        <div class="jenis-code" id="bu-code" style="color:#94a3b8">BU</div>
+        <div class="jenis-name">Badan Usaha</div>
+        <div class="jenis-desc">PT, CV, atau entitas usaha lainnya</div>
+      </div>
+    </div>
+
+    <!-- TIPE BADAN USAHA (shown for BU) -->
+    <div id="section-tipe-bu" style="display:none; margin-bottom:20px;">
+      <div class="section-label">Tipe Badan Usaha <span style="color:#ef4444">*</span></div>
+      <div class="tipe-row">
+        <div class="tipe-chip active" onclick="selectTipe(this)">PT<span class="tipe-sub">Perseroan Terbatas</span></div>
+        <div class="tipe-chip" onclick="selectTipe(this)">CV<span class="tipe-sub">Commanditaire Vennootschap</span></div>
+        <div class="tipe-chip" onclick="selectTipe(this)">LAINNYA<span class="tipe-sub">Koperasi, UD, dll</span></div>
+      </div>
+    </div>
+
+    <!-- ── DATA WAJIB PAJAK ── -->
+    <div class="section-label">Data Wajib Pajak</div>
+
+    <!-- HINT CONDITIONAL -->
+    <div class="conditional-hint op" id="hint-op">
+      <b>Orang Pribadi:</b> NIK wajib. NPWP dan NIB bersifat opsional.
+    </div>
+    <div class="conditional-hint bu" id="hint-bu" style="display:none">
+      <b>Badan Usaha:</b> Minimal salah satu dari NIB atau NPWP wajib diisi.
+    </div>
+
+    <div class="form-grid">
+
+      <!-- NAMA -->
+      <div class="field full">
+        <label>Nama Lengkap / Nama Usaha <span class="req">*</span></label>
+        <input type="text" id="f-nama" placeholder="cth. Budi Santoso / CV Maju Jaya" />
+      </div>
+
+      <!-- NIK (OP only) -->
+      <div class="field" id="field-nik">
+        <label>NIK <span class="req">*</span></label>
+        <input type="text" id="f-nik" placeholder="16 digit angka" maxlength="16" class="error" />
+        <span class="err-msg" id="nik-err">NIK harus 16 digit angka</span>
+      </div>
+
+      <!-- NAMA USAHA (OP: opsional, BU: field utama) -->
+      <div class="field" id="field-nama-usaha" style="display:none">
+        <label>Nama Usaha <span class="req">*</span></label>
+        <input type="text" id="f-nama-usaha" placeholder="Nama resmi badan usaha" />
+      </div>
+
+      <!-- NPWP -->
+      <div class="field">
+        <label>NPWP</label>
+        <input type="text" id="f-npwp" placeholder="XX.XXX.XXX.X-XXX.XXX" />
+        <span class="hint">Opsional kecuali BU tanpa NIB</span>
+      </div>
+
+      <!-- NIB -->
+      <div class="field">
+        <label>NIB</label>
+        <input type="text" id="f-nib" placeholder="Nomor Induk Berusaha" />
+        <span class="hint">Opsional kecuali BU tanpa NPWP</span>
+      </div>
+
+    </div>
+
+    <!-- ── ALAMAT & WILAYAH ── -->
+    <div class="section-label" style="margin-top:24px">Alamat & Wilayah</div>
+    <div class="form-grid">
+
+      <div class="field full">
+        <label>Alamat</label>
+        <input type="text" id="f-alamat" placeholder="Jl. Nama Jalan No. X, RT/RW" />
+      </div>
+
+      <div class="field">
+        <label>Kecamatan</label>
+        <select id="f-kecamatan" onchange="updateKelurahan()">
+          <option value="">— Pilih Kecamatan —</option>
+          <option value="1601">Banding Agung</option>
+          <option value="1602">Buay Bahuga</option>
+          <option value="1603">Buay Pemaca</option>
+          <option value="1604" selected>Buay Rawan</option>
+          <option value="1605">Buay Sandang Aji</option>
+          <option value="1606">Muaradua</option>
+          <option value="1607">Mekakau Ilir</option>
+          <option value="1608">Simpang</option>
+          <option value="1609">Sinar Peninjauan</option>
+          <option value="1610">Pulau Beringin</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label>Kelurahan / Desa</label>
+        <select id="f-kelurahan">
+          <option value="">— Pilih Kelurahan/Desa —</option>
+          <option value="01">Muaradua</option>
+          <option value="02">Tanjung Raya</option>
+          <option value="03" selected>Karang Agung</option>
+          <option value="04">Simpang Sender</option>
+        </select>
+        <span class="hint" id="bps-kode-hint">Kode BPS: <b>04.03</b> → akan masuk NPWPD</span>
+      </div>
+
+    </div>
+
+    <!-- ── KONTAK ── -->
+    <div class="section-label" style="margin-top:24px">Kontak (Opsional)</div>
+    <div class="form-grid">
+
+      <div class="field">
+        <label>No. Telepon</label>
+        <input type="tel" id="f-telepon" placeholder="08xxxxxxxx" />
+      </div>
+
+      <div class="field">
+        <label>Email</label>
+        <input type="email" id="f-email" placeholder="email@domain.com" />
+      </div>
+
+    </div>
+
+    <hr class="divider" />
+
+    <!-- ACTIONS -->
+    <div class="actions">
+      <button class="btn btn-primary" onclick="simulateSave()">💾 Simpan & Daftarkan</button>
+      <button class="btn btn-ghost">Batal</button>
+      <span style="font-size:12px; color:#94a3b8; margin-left:auto">NPWPD akan digenerate otomatis setelah disimpan</span>
+    </div>
+
+  </div><!-- /card -->
+
+</div><!-- /page -->
+
+<!-- SUCCESS MODAL -->
+<div id="modal-success" style="display:none; position:fixed; inset:0; background:rgba(0,0,0,.4); z-index:100; display:none; align-items:center; justify-content:center;">
+  <div style="background:white; border-radius:16px; padding:36px 40px; max-width:420px; text-align:center; box-shadow:0 20px 40px rgba(0,0,0,.2);">
+    <div style="font-size:48px; margin-bottom:16px;">✅</div>
+    <h2 style="font-size:20px; font-weight:700; color:#1e3a5f; margin-bottom:8px;">WP Berhasil Didaftarkan</h2>
+    <p style="font-size:13px; color:#64748b; margin-bottom:20px;">NPWPD telah diterbitkan otomatis</p>
+    <div style="background:#f1f5f9; border-radius:10px; padding:16px 24px; margin-bottom:24px;">
+      <div style="font-size:11px; color:#94a3b8; font-weight:600; text-transform:uppercase; letter-spacing:.5px; margin-bottom:6px;">NPWPD</div>
+      <div id="npwpd-result" style="font-family:'Courier New',monospace; font-size:28px; font-weight:800; color:#1e3a5f; letter-spacing:4px;">P1.01.0001.04.03</div>
+    </div>
+    <button class="btn btn-primary" onclick="document.getElementById('modal-success').style.display='none'" style="width:100%">Tutup</button>
+  </div>
+</div>
+
+<script>
+  function setMode(mode) {
+    const isOp = mode === 'op';
+    const isBu = mode === 'bu';
+    const isErr = mode === 'err';
+
+    // jenis cards
+    document.getElementById('card-op').className = isOp ? 'jenis-card active-op' : 'jenis-card';
+    document.getElementById('card-bu').className = isBu ? 'jenis-card active-bu' : 'jenis-card';
+    document.getElementById('check-op').style.background = isOp ? '#2563eb' : '#e2e8f0';
+    document.getElementById('check-op').style.color = isOp ? 'white' : '#94a3b8';
+    document.getElementById('check-op').textContent = isOp ? '✓' : '○';
+    document.getElementById('check-bu').style.background = isBu ? '#7c3aed' : '#e2e8f0';
+    document.getElementById('check-bu').style.color = isBu ? 'white' : '#94a3b8';
+    document.getElementById('check-bu').textContent = isBu ? '✓' : '○';
+    document.getElementById('bu-code').style.color = isBu ? '#7c3aed' : '#94a3b8';
+
+    // tipe BU
+    document.getElementById('section-tipe-bu').style.display = isBu ? 'block' : 'none';
+    // hints
+    document.getElementById('hint-op').style.display = (isOp || isErr) ? 'block' : 'none';
+    document.getElementById('hint-bu').style.display = isBu ? 'block' : 'none';
+
+    // fields
+    document.getElementById('field-nik').style.display = (isOp || isErr) ? 'block' : 'none';
+    document.getElementById('field-nama-usaha').style.display = isBu ? 'block' : 'none';
+
+    // error box
+    document.getElementById('err-box').style.display = isErr ? 'block' : 'none';
+    document.getElementById('f-nik').className = isErr ? 'error' : '';
+    document.getElementById('nik-err').style.display = isErr ? 'block' : 'none';
+
+    // demo tabs
+    document.querySelectorAll('.demo-tab').forEach((t, i) => {
+      t.className = 'demo-tab' + (
+        (mode === 'op' && i === 0) || (mode === 'bu' && i === 1) || (mode === 'err' && i === 2) ? ' active' : ''
+      );
+    });
+
+    // update NPWPD preview
+    document.getElementById('npwpd-prev').textContent = isBu
+      ? 'P2.01.____.__.__'
+      : 'P1.01.____.__.__';
+  }
+
+  function selectTipe(el) {
+    document.querySelectorAll('.tipe-chip').forEach(c => c.className = 'tipe-chip');
+    el.className = 'tipe-chip active';
+  }
+
+  function simulateSave() {
+    const modal = document.getElementById('modal-success');
+    modal.style.display = 'flex';
+  }
+</script>
+</body>
+</html>

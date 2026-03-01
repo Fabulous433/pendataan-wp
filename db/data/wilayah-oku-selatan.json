@@ -1,0 +1,1971 @@
+﻿{
+    "wilayah":  [
+                    {
+                        "kode":  "1609",
+                        "nama":  "Kabupaten Ogan Komering Ulu Selatan",
+                        "level":  2,
+                        "jenis_wilayah":  "KAB_KOTA",
+                        "kode_induk":  "16"
+                    },
+                    {
+                        "kode":  "1609001",
+                        "nama":  "Kisam Ilir",
+                        "level":  3,
+                        "jenis_wilayah":  "KECAMATAN",
+                        "kode_induk":  "1609"
+                    },
+                    {
+                        "kode":  "1609002",
+                        "nama":  "Warkuk Ranau Selatan",
+                        "level":  3,
+                        "jenis_wilayah":  "KECAMATAN",
+                        "kode_induk":  "1609"
+                    },
+                    {
+                        "kode":  "1609003",
+                        "nama":  "Runjung Agung",
+                        "level":  3,
+                        "jenis_wilayah":  "KECAMATAN",
+                        "kode_induk":  "1609"
+                    },
+                    {
+                        "kode":  "1609004",
+                        "nama":  "Sungai Are",
+                        "level":  3,
+                        "jenis_wilayah":  "KECAMATAN",
+                        "kode_induk":  "1609"
+                    },
+                    {
+                        "kode":  "1609005",
+                        "nama":  "Sindang Danau",
+                        "level":  3,
+                        "jenis_wilayah":  "KECAMATAN",
+                        "kode_induk":  "1609"
+                    },
+                    {
+                        "kode":  "1609006",
+                        "nama":  "BPR Ranau Tengah",
+                        "level":  3,
+                        "jenis_wilayah":  "KECAMATAN",
+                        "kode_induk":  "1609"
+                    },
+                    {
+                        "kode":  "1609010",
+                        "nama":  "Banding Agung",
+                        "level":  3,
+                        "jenis_wilayah":  "KECAMATAN",
+                        "kode_induk":  "1609"
+                    },
+                    {
+                        "kode":  "1609011",
+                        "nama":  "Mekakau Ilir",
+                        "level":  3,
+                        "jenis_wilayah":  "KECAMATAN",
+                        "kode_induk":  "1609"
+                    },
+                    {
+                        "kode":  "1609020",
+                        "nama":  "Pulau Beringin",
+                        "level":  3,
+                        "jenis_wilayah":  "KECAMATAN",
+                        "kode_induk":  "1609"
+                    },
+                    {
+                        "kode":  "1609030",
+                        "nama":  "Muaradua Kisam",
+                        "level":  3,
+                        "jenis_wilayah":  "KECAMATAN",
+                        "kode_induk":  "1609"
+                    },
+                    {
+                        "kode":  "1609031",
+                        "nama":  "Kisam Tinggi",
+                        "level":  3,
+                        "jenis_wilayah":  "KECAMATAN",
+                        "kode_induk":  "1609"
+                    },
+                    {
+                        "kode":  "1609040",
+                        "nama":  "Muaradua",
+                        "level":  3,
+                        "jenis_wilayah":  "KECAMATAN",
+                        "kode_induk":  "1609"
+                    },
+                    {
+                        "kode":  "1609041",
+                        "nama":  "Buay Sandang Aji",
+                        "level":  3,
+                        "jenis_wilayah":  "KECAMATAN",
+                        "kode_induk":  "1609"
+                    },
+                    {
+                        "kode":  "1609042",
+                        "nama":  "Buay Runjung",
+                        "level":  3,
+                        "jenis_wilayah":  "KECAMATAN",
+                        "kode_induk":  "1609"
+                    },
+                    {
+                        "kode":  "1609043",
+                        "nama":  "Buay Rawan",
+                        "level":  3,
+                        "jenis_wilayah":  "KECAMATAN",
+                        "kode_induk":  "1609"
+                    },
+                    {
+                        "kode":  "1609050",
+                        "nama":  "Simpang",
+                        "level":  3,
+                        "jenis_wilayah":  "KECAMATAN",
+                        "kode_induk":  "1609"
+                    },
+                    {
+                        "kode":  "1609051",
+                        "nama":  "Buay Pemaca",
+                        "level":  3,
+                        "jenis_wilayah":  "KECAMATAN",
+                        "kode_induk":  "1609"
+                    },
+                    {
+                        "kode":  "1609052",
+                        "nama":  "Buana Pemaca",
+                        "level":  3,
+                        "jenis_wilayah":  "KECAMATAN",
+                        "kode_induk":  "1609"
+                    },
+                    {
+                        "kode":  "1609053",
+                        "nama":  "Tiga Dihaji",
+                        "level":  3,
+                        "jenis_wilayah":  "KECAMATAN",
+                        "kode_induk":  "1609"
+                    },
+                    {
+                        "kode":  "1609054",
+                        "nama":  "Wilayah OKU Selatan",
+                        "level":  3,
+                        "jenis_wilayah":  "KECAMATAN",
+                        "kode_induk":  "1609"
+                    },
+                    {
+                        "kode":  "1609001001",
+                        "nama":  "Pulau Kemiling",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609001"
+                    },
+                    {
+                        "kode":  "1609001002",
+                        "nama":  "Siring Alam",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609001"
+                    },
+                    {
+                        "kode":  "1609001003",
+                        "nama":  "Pengandonan",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609001"
+                    },
+                    {
+                        "kode":  "1609001004",
+                        "nama":  "Pius",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609001"
+                    },
+                    {
+                        "kode":  "1609001005",
+                        "nama":  "Keban Agung",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609001"
+                    },
+                    {
+                        "kode":  "1609001006",
+                        "nama":  "Muara Sindang",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609001"
+                    },
+                    {
+                        "kode":  "1609001007",
+                        "nama":  "Simpang Campang",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609001"
+                    },
+                    {
+                        "kode":  "1609001070",
+                        "nama":  "Campang Jaya",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609001"
+                    },
+                    {
+                        "kode":  "1609001071",
+                        "nama":  "Tanjung Jati",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609001"
+                    },
+                    {
+                        "kode":  "1609002001",
+                        "nama":  "Kota Batu",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609002"
+                    },
+                    {
+                        "kode":  "1609002002",
+                        "nama":  "Sukajaya",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609002"
+                    },
+                    {
+                        "kode":  "1609002003",
+                        "nama":  "Tanjung Jati",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609002"
+                    },
+                    {
+                        "kode":  "1609002004",
+                        "nama":  "Pagar Dewa",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609002"
+                    },
+                    {
+                        "kode":  "1609002005",
+                        "nama":  "Pilla",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609002"
+                    },
+                    {
+                        "kode":  "1609002006",
+                        "nama":  "Gunung Aji",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609002"
+                    },
+                    {
+                        "kode":  "1609002008",
+                        "nama":  "Gunung Raya",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609002"
+                    },
+                    {
+                        "kode":  "1609002009",
+                        "nama":  "Remanam Jaya",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609002"
+                    },
+                    {
+                        "kode":  "1609002010",
+                        "nama":  "Mekar Sari",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609002"
+                    },
+                    {
+                        "kode":  "1609002011",
+                        "nama":  "Kiwis Raya",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609002"
+                    },
+                    {
+                        "kode":  "1609002013",
+                        "nama":  "Segigok Raya",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609002"
+                    },
+                    {
+                        "kode":  "1609002014",
+                        "nama":  "Bumi Agung",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609002"
+                    },
+                    {
+                        "kode":  "1609002015",
+                        "nama":  "Gedung Ranau",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609002"
+                    },
+                    {
+                        "kode":  "1609002016",
+                        "nama":  "Bedeng Tiga",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609002"
+                    },
+                    {
+                        "kode":  "1609002017",
+                        "nama":  "Tanjung Baru Warkuk",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609002"
+                    },
+                    {
+                        "kode":  "1609002018",
+                        "nama":  "Way Wangi Seminung",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609002"
+                    },
+                    {
+                        "kode":  "1609003001",
+                        "nama":  "Air Baru",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609003"
+                    },
+                    {
+                        "kode":  "1609003002",
+                        "nama":  "Merpang",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609003"
+                    },
+                    {
+                        "kode":  "1609003003",
+                        "nama":  "Gedung Wani",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609003"
+                    },
+                    {
+                        "kode":  "1609003004",
+                        "nama":  "Bumi Genap",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609003"
+                    },
+                    {
+                        "kode":  "1609003005",
+                        "nama":  "Penanggungan",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609003"
+                    },
+                    {
+                        "kode":  "1609003006",
+                        "nama":  "Tanjung Kurung",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609003"
+                    },
+                    {
+                        "kode":  "1609003007",
+                        "nama":  "Karang Endah",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609003"
+                    },
+                    {
+                        "kode":  "1609003008",
+                        "nama":  "Gedung Nyawa",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609003"
+                    },
+                    {
+                        "kode":  "1609003009",
+                        "nama":  "Sura",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609003"
+                    },
+                    {
+                        "kode":  "1609004001",
+                        "nama":  "Simpang Luas",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609004"
+                    },
+                    {
+                        "kode":  "1609004010",
+                        "nama":  "Pulau Kemuning",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609004"
+                    },
+                    {
+                        "kode":  "1609004011",
+                        "nama":  "Cukoh Nau",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609004"
+                    },
+                    {
+                        "kode":  "1609004012",
+                        "nama":  "Ujan Mas",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609004"
+                    },
+                    {
+                        "kode":  "1609004013",
+                        "nama":  "Sadau Jaya",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609004"
+                    },
+                    {
+                        "kode":  "1609004014",
+                        "nama":  "Guntung Jaya",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609004"
+                    },
+                    {
+                        "kode":  "1609004015",
+                        "nama":  "Tanah Pilih",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609004"
+                    },
+                    {
+                        "kode":  "1609004016",
+                        "nama":  "Pecah Pinggan",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609004"
+                    },
+                    {
+                        "kode":  "1609004018",
+                        "nama":  "Sebaja",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609004"
+                    },
+                    {
+                        "kode":  "1609005001",
+                        "nama":  "Muara Sindang Ilir",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609005"
+                    },
+                    {
+                        "kode":  "1609005002",
+                        "nama":  "Tanjung Harapan",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609005"
+                    },
+                    {
+                        "kode":  "1609005003",
+                        "nama":  "Ulu Danau",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609005"
+                    },
+                    {
+                        "kode":  "1609005004",
+                        "nama":  "Watas",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609005"
+                    },
+                    {
+                        "kode":  "1609005005",
+                        "nama":  "Tebat Layang",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609005"
+                    },
+                    {
+                        "kode":  "1609005017",
+                        "nama":  "Muara Sindang Tengah",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609005"
+                    },
+                    {
+                        "kode":  "1609005018",
+                        "nama":  "Pematang Danau",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609005"
+                    },
+                    {
+                        "kode":  "1609006001",
+                        "nama":  "Sukabumi",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609006"
+                    },
+                    {
+                        "kode":  "1609006002",
+                        "nama":  "Tanjung Sari",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609006"
+                    },
+                    {
+                        "kode":  "1609006003",
+                        "nama":  "Padang Ratu",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609006"
+                    },
+                    {
+                        "kode":  "1609006004",
+                        "nama":  "Gedung Baru",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609006"
+                    },
+                    {
+                        "kode":  "1609006005",
+                        "nama":  "Tanjung Setia",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609006"
+                    },
+                    {
+                        "kode":  "1609006006",
+                        "nama":  "Simpang Sender",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609006"
+                    },
+                    {
+                        "kode":  "1609006007",
+                        "nama":  "Sumber Mulia",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609006"
+                    },
+                    {
+                        "kode":  "1609006008",
+                        "nama":  "Sukarami",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609006"
+                    },
+                    {
+                        "kode":  "1609006010",
+                        "nama":  "Hangkusa",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609006"
+                    },
+                    {
+                        "kode":  "1609006011",
+                        "nama":  "Jepara",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609006"
+                    },
+                    {
+                        "kode":  "1609006012",
+                        "nama":  "Subik",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609006"
+                    },
+                    {
+                        "kode":  "1609006013",
+                        "nama":  "Sukamarga",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609006"
+                    },
+                    {
+                        "kode":  "1609006014",
+                        "nama":  "Tanjung Kemala",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609006"
+                    },
+                    {
+                        "kode":  "1609006015",
+                        "nama":  "Sumber Jaya",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609006"
+                    },
+                    {
+                        "kode":  "1609006016",
+                        "nama":  "Wayrelai",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609006"
+                    },
+                    {
+                        "kode":  "1609006017",
+                        "nama":  "Tanjung Baru Ranau",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609006"
+                    },
+                    {
+                        "kode":  "1609006018",
+                        "nama":  "Simpang Sender Selatan",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609006"
+                    },
+                    {
+                        "kode":  "1609006019",
+                        "nama":  "Simpang Sender Utara",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609006"
+                    },
+                    {
+                        "kode":  "1609006020",
+                        "nama":  "Simpang Sender Timur",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609006"
+                    },
+                    {
+                        "kode":  "1609006021",
+                        "nama":  "Simpang Sender Tengah",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609006"
+                    },
+                    {
+                        "kode":  "1609006022",
+                        "nama":  "Serumpun Jaya",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609006"
+                    },
+                    {
+                        "kode":  "1609006023",
+                        "nama":  "Pakhda Suka",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609006"
+                    },
+                    {
+                        "kode":  "1609010020",
+                        "nama":  "Way Timah",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609010"
+                    },
+                    {
+                        "kode":  "1609010021",
+                        "nama":  "Sipatuhu",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609010"
+                    },
+                    {
+                        "kode":  "1609010022",
+                        "nama":  "Banding Agung",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609010"
+                    },
+                    {
+                        "kode":  "1609010023",
+                        "nama":  "Surabaya",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609010"
+                    },
+                    {
+                        "kode":  "1609010024",
+                        "nama":  "Bandar Agung",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609010"
+                    },
+                    {
+                        "kode":  "1609010025",
+                        "nama":  "Suka Negeri",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609010"
+                    },
+                    {
+                        "kode":  "1609010026",
+                        "nama":  "Sugih Waras",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609010"
+                    },
+                    {
+                        "kode":  "1609010027",
+                        "nama":  "Rantau Nipis",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609010"
+                    },
+                    {
+                        "kode":  "1609010028",
+                        "nama":  "Air Rupik",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609010"
+                    },
+                    {
+                        "kode":  "1609010029",
+                        "nama":  "Terap Mulia",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609010"
+                    },
+                    {
+                        "kode":  "1609010030",
+                        "nama":  "Sipatuhu II",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609010"
+                    },
+                    {
+                        "kode":  "1609010031",
+                        "nama":  "Sidodadi",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609010"
+                    },
+                    {
+                        "kode":  "1609010032",
+                        "nama":  "Talang Merbau",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609010"
+                    },
+                    {
+                        "kode":  "1609010033",
+                        "nama":  "Penantian",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609010"
+                    },
+                    {
+                        "kode":  "1609010034",
+                        "nama":  "Sukamaju",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609010"
+                    },
+                    {
+                        "kode":  "1609010035",
+                        "nama":  "Surabaya Timur",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609010"
+                    },
+                    {
+                        "kode":  "1609010036",
+                        "nama":  "Tangsi Agung",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609010"
+                    },
+                    {
+                        "kode":  "1609010038",
+                        "nama":  "Tanjung Agung",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609010"
+                    },
+                    {
+                        "kode":  "1609010039",
+                        "nama":  "Sumber Makmur",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609010"
+                    },
+                    {
+                        "kode":  "1609010040",
+                        "nama":  "Karang Indah",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609010"
+                    },
+                    {
+                        "kode":  "1609010041",
+                        "nama":  "Telanai",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609010"
+                    },
+                    {
+                        "kode":  "1609010042",
+                        "nama":  "Tanjung Harapan",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609010"
+                    },
+                    {
+                        "kode":  "1609011028",
+                        "nama":  "Kota Dalam",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609011"
+                    },
+                    {
+                        "kode":  "1609011029",
+                        "nama":  "Teluk Agung",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609011"
+                    },
+                    {
+                        "kode":  "1609011030",
+                        "nama":  "Tanjung Besar",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609011"
+                    },
+                    {
+                        "kode":  "1609011031",
+                        "nama":  "Pulau Duku",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609011"
+                    },
+                    {
+                        "kode":  "1609011032",
+                        "nama":  "Sinar Marga",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609011"
+                    },
+                    {
+                        "kode":  "1609011033",
+                        "nama":  "Kota Baru",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609011"
+                    },
+                    {
+                        "kode":  "1609011034",
+                        "nama":  "Galang Tinggi",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609011"
+                    },
+                    {
+                        "kode":  "1609011035",
+                        "nama":  "Sukaraja",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609011"
+                    },
+                    {
+                        "kode":  "1609011036",
+                        "nama":  "Sri Menanti",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609011"
+                    },
+                    {
+                        "kode":  "1609011037",
+                        "nama":  "Bunut",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609011"
+                    },
+                    {
+                        "kode":  "1609011038",
+                        "nama":  "Kemang Bandung",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609011"
+                    },
+                    {
+                        "kode":  "1609011039",
+                        "nama":  "Kepayang",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609011"
+                    },
+                    {
+                        "kode":  "1609011041",
+                        "nama":  "Perean",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609011"
+                    },
+                    {
+                        "kode":  "1609011042",
+                        "nama":  "Selabung Belimbing Jaya",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609011"
+                    },
+                    {
+                        "kode":  "1609011043",
+                        "nama":  "Air Baru",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609011"
+                    },
+                    {
+                        "kode":  "1609020002",
+                        "nama":  "Pagar Agung",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609020"
+                    },
+                    {
+                        "kode":  "1609020003",
+                        "nama":  "Gunung Batu",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609020"
+                    },
+                    {
+                        "kode":  "1609020004",
+                        "nama":  "Kemu",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609020"
+                    },
+                    {
+                        "kode":  "1609020005",
+                        "nama":  "Simpang Pancur",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609020"
+                    },
+                    {
+                        "kode":  "1609020006",
+                        "nama":  "Tanjung Kari",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609020"
+                    },
+                    {
+                        "kode":  "1609020007",
+                        "nama":  "Aromantai",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609020"
+                    },
+                    {
+                        "kode":  "1609020008",
+                        "nama":  "Pulau Beringin",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609020"
+                    },
+                    {
+                        "kode":  "1609020009",
+                        "nama":  "Tanjung Bulan",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609020"
+                    },
+                    {
+                        "kode":  "1609020010",
+                        "nama":  "Pematang Obar",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609020"
+                    },
+                    {
+                        "kode":  "1609020011",
+                        "nama":  "Pulau Beringin Utara",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609020"
+                    },
+                    {
+                        "kode":  "1609020064",
+                        "nama":  "Kemu Ulu",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609020"
+                    },
+                    {
+                        "kode":  "1609020065",
+                        "nama":  "Anugrah Kemu",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609020"
+                    },
+                    {
+                        "kode":  "1609020066",
+                        "nama":  "Tanjung Bulan Ulu",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609020"
+                    },
+                    {
+                        "kode":  "1609030001",
+                        "nama":  "Lawang Agung",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609030"
+                    },
+                    {
+                        "kode":  "1609030002",
+                        "nama":  "Bayur Tengah",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609030"
+                    },
+                    {
+                        "kode":  "1609030003",
+                        "nama":  "Tanjung Tebat",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609030"
+                    },
+                    {
+                        "kode":  "1609030004",
+                        "nama":  "Sugihan",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609030"
+                    },
+                    {
+                        "kode":  "1609030005",
+                        "nama":  "Penyandingan",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609030"
+                    },
+                    {
+                        "kode":  "1609030006",
+                        "nama":  "Alun Dua",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609030"
+                    },
+                    {
+                        "kode":  "1609030007",
+                        "nama":  "Dusun Tengah",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609030"
+                    },
+                    {
+                        "kode":  "1609030008",
+                        "nama":  "Ulak Agung Ilir",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609030"
+                    },
+                    {
+                        "kode":  "1609030009",
+                        "nama":  "Bandar Alam Baru",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609030"
+                    },
+                    {
+                        "kode":  "1609030010",
+                        "nama":  "Gunung Gare",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609030"
+                    },
+                    {
+                        "kode":  "1609030018",
+                        "nama":  "Tanjung Beringin",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609030"
+                    },
+                    {
+                        "kode":  "1609030019",
+                        "nama":  "Ulak Agung Ulu",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609030"
+                    },
+                    {
+                        "kode":  "1609030020",
+                        "nama":  "Muaradua Kisam",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609030"
+                    },
+                    {
+                        "kode":  "1609030021",
+                        "nama":  "Pagar Dewa",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609030"
+                    },
+                    {
+                        "kode":  "1609030022",
+                        "nama":  "Sukananti",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609030"
+                    },
+                    {
+                        "kode":  "1609030029",
+                        "nama":  "Suka Raja",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609030"
+                    },
+                    {
+                        "kode":  "1609030030",
+                        "nama":  "Penantian",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609030"
+                    },
+                    {
+                        "kode":  "1609030040",
+                        "nama":  "Simpang Lubuk Dalam",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609030"
+                    },
+                    {
+                        "kode":  "1609031001",
+                        "nama":  "Tenang",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609031"
+                    },
+                    {
+                        "kode":  "1609031002",
+                        "nama":  "Balaian",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609031"
+                    },
+                    {
+                        "kode":  "1609031003",
+                        "nama":  "Berasang",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609031"
+                    },
+                    {
+                        "kode":  "1609031004",
+                        "nama":  "Tebat Gabus",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609031"
+                    },
+                    {
+                        "kode":  "1609031005",
+                        "nama":  "Padang Lay",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609031"
+                    },
+                    {
+                        "kode":  "1609031006",
+                        "nama":  "Danau Rata",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609031"
+                    },
+                    {
+                        "kode":  "1609031007",
+                        "nama":  "Pajar Bulan",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609031"
+                    },
+                    {
+                        "kode":  "1609031008",
+                        "nama":  "Bandar Alam Lama",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609031"
+                    },
+                    {
+                        "kode":  "1609031009",
+                        "nama":  "Siring Agung",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609031"
+                    },
+                    {
+                        "kode":  "1609031010",
+                        "nama":  "Muara Payang",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609031"
+                    },
+                    {
+                        "kode":  "1609031011",
+                        "nama":  "Kota Padang",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609031"
+                    },
+                    {
+                        "kode":  "1609031012",
+                        "nama":  "Padang Bindu",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609031"
+                    },
+                    {
+                        "kode":  "1609031013",
+                        "nama":  "Gunung Megang",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609031"
+                    },
+                    {
+                        "kode":  "1609031014",
+                        "nama":  "Ulak Pandan",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609031"
+                    },
+                    {
+                        "kode":  "1609031015",
+                        "nama":  "Pulau Panggung",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609031"
+                    },
+                    {
+                        "kode":  "1609031016",
+                        "nama":  "Simpang Tiga",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609031"
+                    },
+                    {
+                        "kode":  "1609031017",
+                        "nama":  "Air Alun",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609031"
+                    },
+                    {
+                        "kode":  "1609031018",
+                        "nama":  "Singa Laga",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609031"
+                    },
+                    {
+                        "kode":  "1609031019",
+                        "nama":  "Simpang Empat",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609031"
+                    },
+                    {
+                        "kode":  "1609040001",
+                        "nama":  "Batu Belang Jaya",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609040"
+                    },
+                    {
+                        "kode":  "1609040012",
+                        "nama":  "Suka Banjar",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609040"
+                    },
+                    {
+                        "kode":  "1609040013",
+                        "nama":  "Sukaraja II",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609040"
+                    },
+                    {
+                        "kode":  "1609040015",
+                        "nama":  "Pelangki",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609040"
+                    },
+                    {
+                        "kode":  "1609040017",
+                        "nama":  "Bumi Agung",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609040"
+                    },
+                    {
+                        "kode":  "1609040018",
+                        "nama":  "Gunung Tiga",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609040"
+                    },
+                    {
+                        "kode":  "1609040019",
+                        "nama":  "Gedung Lepihan",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609040"
+                    },
+                    {
+                        "kode":  "1609040054",
+                        "nama":  "Mehanggin",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609040"
+                    },
+                    {
+                        "kode":  "1609040055",
+                        "nama":  "Pendagan",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609040"
+                    },
+                    {
+                        "kode":  "1609040057",
+                        "nama":  "Pancur Pungah",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609040"
+                    },
+                    {
+                        "kode":  "1609040058",
+                        "nama":  "Kisau",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609040"
+                    },
+                    {
+                        "kode":  "1609040059",
+                        "nama":  "Pasar Muaradua",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609040"
+                    },
+                    {
+                        "kode":  "1609040063",
+                        "nama":  "Datar",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609040"
+                    },
+                    {
+                        "kode":  "1609040064",
+                        "nama":  "Batu Belang 2",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609040"
+                    },
+                    {
+                        "kode":  "1609041020",
+                        "nama":  "Gunung Terang",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609041"
+                    },
+                    {
+                        "kode":  "1609041021",
+                        "nama":  "Suka Rame",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609041"
+                    },
+                    {
+                        "kode":  "1609041022",
+                        "nama":  "Tanjung Raya",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609041"
+                    },
+                    {
+                        "kode":  "1609041024",
+                        "nama":  "Tanjung Menang Ilir",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609041"
+                    },
+                    {
+                        "kode":  "1609041025",
+                        "nama":  "Tanjung Menang Ulu",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609041"
+                    },
+                    {
+                        "kode":  "1609041026",
+                        "nama":  "Kenali",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609041"
+                    },
+                    {
+                        "kode":  "1609041027",
+                        "nama":  "Negeri Cahya",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609041"
+                    },
+                    {
+                        "kode":  "1609041028",
+                        "nama":  "Sukaraja I",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609041"
+                    },
+                    {
+                        "kode":  "1609041029",
+                        "nama":  "Tanjung Iman",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609041"
+                    },
+                    {
+                        "kode":  "1609041030",
+                        "nama":  "Lubuk Liku",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609041"
+                    },
+                    {
+                        "kode":  "1609041031",
+                        "nama":  "Bunga Mas",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609041"
+                    },
+                    {
+                        "kode":  "1609041050",
+                        "nama":  "Kota Karang",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609041"
+                    },
+                    {
+                        "kode":  "1609041051",
+                        "nama":  "Negeri Batin",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609041"
+                    },
+                    {
+                        "kode":  "1609041052",
+                        "nama":  "Madura",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609041"
+                    },
+                    {
+                        "kode":  "1609041053",
+                        "nama":  "Negeri Agung",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609041"
+                    },
+                    {
+                        "kode":  "1609041054",
+                        "nama":  "Talang Baru",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609041"
+                    },
+                    {
+                        "kode":  "1609042032",
+                        "nama":  "Sugih Waras",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609042"
+                    },
+                    {
+                        "kode":  "1609042033",
+                        "nama":  "Pandan Sari",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609042"
+                    },
+                    {
+                        "kode":  "1609042034",
+                        "nama":  "Padang Bindu",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609042"
+                    },
+                    {
+                        "kode":  "1609042035",
+                        "nama":  "Saung Naga",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609042"
+                    },
+                    {
+                        "kode":  "1609042036",
+                        "nama":  "Nagar Agung",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609042"
+                    },
+                    {
+                        "kode":  "1609042037",
+                        "nama":  "Negeri Batin Baru",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609042"
+                    },
+                    {
+                        "kode":  "1609042038",
+                        "nama":  "Kota Aman",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609042"
+                    },
+                    {
+                        "kode":  "1609042039",
+                        "nama":  "Peninjauan",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609042"
+                    },
+                    {
+                        "kode":  "1609042040",
+                        "nama":  "Belambangan",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609042"
+                    },
+                    {
+                        "kode":  "1609042041",
+                        "nama":  "Sukajadi Belambangan",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609042"
+                    },
+                    {
+                        "kode":  "1609042042",
+                        "nama":  "Bedeng Belambangan",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609042"
+                    },
+                    {
+                        "kode":  "1609042043",
+                        "nama":  "Kagelang",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609042"
+                    },
+                    {
+                        "kode":  "1609042045",
+                        "nama":  "Perupus Belambangan",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609042"
+                    },
+                    {
+                        "kode":  "1609042046",
+                        "nama":  "Simpang Saga",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609042"
+                    },
+                    {
+                        "kode":  "1609043002",
+                        "nama":  "Gunung Cahya",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609043"
+                    },
+                    {
+                        "kode":  "1609043003",
+                        "nama":  "Pelawi",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609043"
+                    },
+                    {
+                        "kode":  "1609043004",
+                        "nama":  "Pekuwolan",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609043"
+                    },
+                    {
+                        "kode":  "1609043005",
+                        "nama":  "Sukajaya",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609043"
+                    },
+                    {
+                        "kode":  "1609043006",
+                        "nama":  "Majar",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609043"
+                    },
+                    {
+                        "kode":  "1609043007",
+                        "nama":  "Ruos",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609043"
+                    },
+                    {
+                        "kode":  "1609043008",
+                        "nama":  "Bumi Jaya",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609043"
+                    },
+                    {
+                        "kode":  "1609043009",
+                        "nama":  "Banjar Agung",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609043"
+                    },
+                    {
+                        "kode":  "1609043010",
+                        "nama":  "Bumi Agung Jaya",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609043"
+                    },
+                    {
+                        "kode":  "1609043014",
+                        "nama":  "Rantau Panjang",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609043"
+                    },
+                    {
+                        "kode":  "1609043060",
+                        "nama":  "Bendi",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609043"
+                    },
+                    {
+                        "kode":  "1609050001",
+                        "nama":  "Sinar Mulyo",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609050"
+                    },
+                    {
+                        "kode":  "1609050003",
+                        "nama":  "Simpang Agung",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609050"
+                    },
+                    {
+                        "kode":  "1609050012",
+                        "nama":  "Tanjung Sari",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609050"
+                    },
+                    {
+                        "kode":  "1609050014",
+                        "nama":  "Lubar",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609050"
+                    },
+                    {
+                        "kode":  "1609050015",
+                        "nama":  "Karang Agung",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609050"
+                    },
+                    {
+                        "kode":  "1609050016",
+                        "nama":  "Simpangan",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609050"
+                    },
+                    {
+                        "kode":  "1609050017",
+                        "nama":  "Bungin Campang",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609050"
+                    },
+                    {
+                        "kode":  "1609051001",
+                        "nama":  "Sipin",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609051"
+                    },
+                    {
+                        "kode":  "1609051002",
+                        "nama":  "Tanjung Durian",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609051"
+                    },
+                    {
+                        "kode":  "1609051003",
+                        "nama":  "Kota Way",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609051"
+                    },
+                    {
+                        "kode":  "1609051004",
+                        "nama":  "Karet Jaya",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609051"
+                    },
+                    {
+                        "kode":  "1609051005",
+                        "nama":  "Sri Menanti",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609051"
+                    },
+                    {
+                        "kode":  "1609051006",
+                        "nama":  "Talang Padang",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609051"
+                    },
+                    {
+                        "kode":  "1609051007",
+                        "nama":  "Serakat Jaya",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609051"
+                    },
+                    {
+                        "kode":  "1609051008",
+                        "nama":  "Danau Jaya",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609051"
+                    },
+                    {
+                        "kode":  "1609051009",
+                        "nama":  "Sido Rahayu",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609051"
+                    },
+                    {
+                        "kode":  "1609051010",
+                        "nama":  "Kembang Tinggi",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609051"
+                    },
+                    {
+                        "kode":  "1609051011",
+                        "nama":  "Sidodadi",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609051"
+                    },
+                    {
+                        "kode":  "1609051012",
+                        "nama":  "Sumber Raya",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609051"
+                    },
+                    {
+                        "kode":  "1609051013",
+                        "nama":  "Sumber Ringin",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609051"
+                    },
+                    {
+                        "kode":  "1609051014",
+                        "nama":  "Durian Sembilan",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609051"
+                    },
+                    {
+                        "kode":  "1609051015",
+                        "nama":  "Air Kelian",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609051"
+                    },
+                    {
+                        "kode":  "1609051016",
+                        "nama":  "Tanjung Baru",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609051"
+                    },
+                    {
+                        "kode":  "1609051017",
+                        "nama":  "Tanjung Menang",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609051"
+                    },
+                    {
+                        "kode":  "1609051067",
+                        "nama":  "Tanjung Jaya",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609051"
+                    },
+                    {
+                        "kode":  "1609051069",
+                        "nama":  "Tanjung Sari",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609051"
+                    },
+                    {
+                        "kode":  "1609051070",
+                        "nama":  "Mekar Jaya",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609051"
+                    },
+                    {
+                        "kode":  "1609051071",
+                        "nama":  "Sinar Baru",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609051"
+                    },
+                    {
+                        "kode":  "1609051072",
+                        "nama":  "Sinar Napalan",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609051"
+                    },
+                    {
+                        "kode":  "1609052001",
+                        "nama":  "Damar Pura",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609052"
+                    },
+                    {
+                        "kode":  "1609052002",
+                        "nama":  "Bandar",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609052"
+                    },
+                    {
+                        "kode":  "1609052003",
+                        "nama":  "Jaga Raga",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609052"
+                    },
+                    {
+                        "kode":  "1609052004",
+                        "nama":  "Tanjung Beringin",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609052"
+                    },
+                    {
+                        "kode":  "1609052005",
+                        "nama":  "Tekana",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609052"
+                    },
+                    {
+                        "kode":  "1609052006",
+                        "nama":  "Sinar Danau",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609052"
+                    },
+                    {
+                        "kode":  "1609052007",
+                        "nama":  "Tunas Jaya",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609052"
+                    },
+                    {
+                        "kode":  "1609052070",
+                        "nama":  "Gemiung",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609052"
+                    },
+                    {
+                        "kode":  "1609053001",
+                        "nama":  "Peninggiran",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609053"
+                    },
+                    {
+                        "kode":  "1609053002",
+                        "nama":  "Kuripan",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609053"
+                    },
+                    {
+                        "kode":  "1609053003",
+                        "nama":  "Surabaya",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609053"
+                    },
+                    {
+                        "kode":  "1609053005",
+                        "nama":  "Karang Pendeta",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609053"
+                    },
+                    {
+                        "kode":  "1609053006",
+                        "nama":  "Kota Agung",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609053"
+                    },
+                    {
+                        "kode":  "1609053007",
+                        "nama":  "Suka Bumi",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609053"
+                    },
+                    {
+                        "kode":  "1609053008",
+                        "nama":  "Kuripan Ii",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609053"
+                    },
+                    {
+                        "kode":  "1609053009",
+                        "nama":  "Sukarena",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609053"
+                    },
+                    {
+                        "kode":  "1609054001",
+                        "nama":  "Wilayah OKU Selatan",
+                        "level":  4,
+                        "jenis_wilayah":  "KELURAHAN",
+                        "kode_induk":  "1609054"
+                    }
+                ]
+}

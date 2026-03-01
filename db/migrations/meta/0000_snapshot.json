@@ -1,0 +1,1391 @@
+{
+  "id": "4c8c1496-ad73-410f-8d8b-e0132b110ecc",
+  "prevId": "00000000-0000-0000-0000-000000000000",
+  "version": "6",
+  "dialect": "postgresql",
+  "tables": {
+    "public.users": {
+      "name": "users",
+      "schema": "",
+      "columns": {
+        "id": {
+          "name": "id",
+          "type": "text",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "nama": {
+          "name": "nama",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "email": {
+          "name": "email",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "password_hash": {
+          "name": "password_hash",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "role": {
+          "name": "role",
+          "type": "user_role",
+          "typeSchema": "public",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "status": {
+          "name": "status",
+          "type": "user_status",
+          "typeSchema": "public",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "'AKTIF'"
+        },
+        "created_at": {
+          "name": "created_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "now()"
+        },
+        "updated_at": {
+          "name": "updated_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "now()"
+        },
+        "created_by": {
+          "name": "created_by",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {},
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {
+        "users_email_unique": {
+          "name": "users_email_unique",
+          "nullsNotDistinct": false,
+          "columns": [
+            "email"
+          ]
+        }
+      }
+    },
+    "public.ref_wilayah": {
+      "name": "ref_wilayah",
+      "schema": "",
+      "columns": {
+        "id": {
+          "name": "id",
+          "type": "text",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "kode_wilayah": {
+          "name": "kode_wilayah",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "kode_induk": {
+          "name": "kode_induk",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "nama": {
+          "name": "nama",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "level": {
+          "name": "level",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "level_enum": {
+          "name": "level_enum",
+          "type": "wilayah_level",
+          "typeSchema": "public",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "batas": {
+          "name": "batas",
+          "type": "GEOGRAPHY",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "centroid": {
+          "name": "centroid",
+          "type": "GEOGRAPHY",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "created_at": {
+          "name": "created_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "now()"
+        }
+      },
+      "indexes": {
+        "idx_ref_wilayah_kode_induk": {
+          "name": "idx_ref_wilayah_kode_induk",
+          "columns": [
+            "kode_induk"
+          ],
+          "isUnique": false
+        },
+        "idx_ref_wilayah_level": {
+          "name": "idx_ref_wilayah_level",
+          "columns": [
+            "level"
+          ],
+          "isUnique": false
+        }
+      },
+      "foreignKeys": {},
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {
+        "ref_wilayah_kode_wilayah_unique": {
+          "name": "ref_wilayah_kode_wilayah_unique",
+          "nullsNotDistinct": false,
+          "columns": [
+            "kode_wilayah"
+          ]
+        }
+      }
+    },
+    "public.jenis_pajak_daerah": {
+      "name": "jenis_pajak_daerah",
+      "schema": "",
+      "columns": {
+        "id": {
+          "name": "id",
+          "type": "text",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "kode": {
+          "name": "kode",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "nama": {
+          "name": "nama",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "warna_hex": {
+          "name": "warna_hex",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "is_pbjt": {
+          "name": "is_pbjt",
+          "type": "boolean",
+          "primaryKey": false,
+          "notNull": true,
+          "default": false
+        },
+        "aktif": {
+          "name": "aktif",
+          "type": "boolean",
+          "primaryKey": false,
+          "notNull": true,
+          "default": true
+        },
+        "created_at": {
+          "name": "created_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "now()"
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {},
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {
+        "jenis_pajak_daerah_kode_unique": {
+          "name": "jenis_pajak_daerah_kode_unique",
+          "nullsNotDistinct": false,
+          "columns": [
+            "kode"
+          ]
+        }
+      }
+    },
+    "public.wp_daerah": {
+      "name": "wp_daerah",
+      "schema": "",
+      "columns": {
+        "id": {
+          "name": "id",
+          "type": "text",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "npwpd": {
+          "name": "npwpd",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "jenis_wp": {
+          "name": "jenis_wp",
+          "type": "jenis_wp",
+          "typeSchema": "public",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "status": {
+          "name": "status",
+          "type": "wp_status",
+          "typeSchema": "public",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "'AKTIF'"
+        },
+        "nama": {
+          "name": "nama",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "nik": {
+          "name": "nik",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "npwp": {
+          "name": "npwp",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "nib": {
+          "name": "nib",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "alamat": {
+          "name": "alamat",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "kelurahan": {
+          "name": "kelurahan",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "kecamatan": {
+          "name": "kecamatan",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "kode_wilayah": {
+          "name": "kode_wilayah",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "telepon": {
+          "name": "telepon",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "email": {
+          "name": "email",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "nama_usaha": {
+          "name": "nama_usaha",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "deleted_at": {
+          "name": "deleted_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "created_at": {
+          "name": "created_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "now()"
+        },
+        "updated_at": {
+          "name": "updated_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "now()"
+        },
+        "created_by": {
+          "name": "created_by",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "updated_by": {
+          "name": "updated_by",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        }
+      },
+      "indexes": {
+        "idx_wp_daerah_status": {
+          "name": "idx_wp_daerah_status",
+          "columns": [
+            "status"
+          ],
+          "isUnique": false
+        },
+        "idx_wp_daerah_kode_wilayah": {
+          "name": "idx_wp_daerah_kode_wilayah",
+          "columns": [
+            "kode_wilayah"
+          ],
+          "isUnique": false
+        }
+      },
+      "foreignKeys": {
+        "wp_daerah_created_by_users_id_fk": {
+          "name": "wp_daerah_created_by_users_id_fk",
+          "tableFrom": "wp_daerah",
+          "tableTo": "users",
+          "columnsFrom": [
+            "created_by"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "no action",
+          "onUpdate": "no action"
+        },
+        "wp_daerah_updated_by_users_id_fk": {
+          "name": "wp_daerah_updated_by_users_id_fk",
+          "tableFrom": "wp_daerah",
+          "tableTo": "users",
+          "columnsFrom": [
+            "updated_by"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "no action",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {
+        "wp_daerah_npwpd_unique": {
+          "name": "wp_daerah_npwpd_unique",
+          "nullsNotDistinct": false,
+          "columns": [
+            "npwpd"
+          ]
+        },
+        "wp_daerah_nik_unique": {
+          "name": "wp_daerah_nik_unique",
+          "nullsNotDistinct": false,
+          "columns": [
+            "nik"
+          ]
+        }
+      }
+    },
+    "public.objek_pajak_daerah": {
+      "name": "objek_pajak_daerah",
+      "schema": "",
+      "columns": {
+        "id": {
+          "name": "id",
+          "type": "text",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "kode_objek": {
+          "name": "kode_objek",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "nama_objek": {
+          "name": "nama_objek",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "wp_id": {
+          "name": "wp_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "jenis_pajak_id": {
+          "name": "jenis_pajak_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "status": {
+          "name": "status",
+          "type": "objek_status",
+          "typeSchema": "public",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "'AKTIF'"
+        },
+        "koordinat": {
+          "name": "koordinat",
+          "type": "GEOGRAPHY(POINT, 4326)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "alamat": {
+          "name": "alamat",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "kode_wilayah": {
+          "name": "kode_wilayah",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "foto_urls": {
+          "name": "foto_urls",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "'[]'::jsonb"
+        },
+        "device_id": {
+          "name": "device_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "deleted_at": {
+          "name": "deleted_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "created_at": {
+          "name": "created_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "now()"
+        },
+        "updated_at": {
+          "name": "updated_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "now()"
+        },
+        "created_by": {
+          "name": "created_by",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "updated_by": {
+          "name": "updated_by",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        }
+      },
+      "indexes": {
+        "idx_objek_kode_wilayah": {
+          "name": "idx_objek_kode_wilayah",
+          "columns": [
+            "kode_wilayah"
+          ],
+          "isUnique": false
+        },
+        "idx_objek_jenis_pajak": {
+          "name": "idx_objek_jenis_pajak",
+          "columns": [
+            "jenis_pajak_id"
+          ],
+          "isUnique": false
+        },
+        "idx_objek_wp_id": {
+          "name": "idx_objek_wp_id",
+          "columns": [
+            "wp_id"
+          ],
+          "isUnique": false
+        },
+        "idx_objek_status": {
+          "name": "idx_objek_status",
+          "columns": [
+            "status"
+          ],
+          "isUnique": false
+        }
+      },
+      "foreignKeys": {
+        "objek_pajak_daerah_wp_id_wp_daerah_id_fk": {
+          "name": "objek_pajak_daerah_wp_id_wp_daerah_id_fk",
+          "tableFrom": "objek_pajak_daerah",
+          "tableTo": "wp_daerah",
+          "columnsFrom": [
+            "wp_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "no action",
+          "onUpdate": "no action"
+        },
+        "objek_pajak_daerah_jenis_pajak_id_jenis_pajak_daerah_id_fk": {
+          "name": "objek_pajak_daerah_jenis_pajak_id_jenis_pajak_daerah_id_fk",
+          "tableFrom": "objek_pajak_daerah",
+          "tableTo": "jenis_pajak_daerah",
+          "columnsFrom": [
+            "jenis_pajak_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "no action",
+          "onUpdate": "no action"
+        },
+        "objek_pajak_daerah_created_by_users_id_fk": {
+          "name": "objek_pajak_daerah_created_by_users_id_fk",
+          "tableFrom": "objek_pajak_daerah",
+          "tableTo": "users",
+          "columnsFrom": [
+            "created_by"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "no action",
+          "onUpdate": "no action"
+        },
+        "objek_pajak_daerah_updated_by_users_id_fk": {
+          "name": "objek_pajak_daerah_updated_by_users_id_fk",
+          "tableFrom": "objek_pajak_daerah",
+          "tableTo": "users",
+          "columnsFrom": [
+            "updated_by"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "no action",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {
+        "objek_pajak_daerah_kode_objek_unique": {
+          "name": "objek_pajak_daerah_kode_objek_unique",
+          "nullsNotDistinct": false,
+          "columns": [
+            "kode_objek"
+          ]
+        }
+      }
+    },
+    "public.objek_pbjt": {
+      "name": "objek_pbjt",
+      "schema": "",
+      "columns": {
+        "id": {
+          "name": "id",
+          "type": "text",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "objek_id": {
+          "name": "objek_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "segmen_pbjt": {
+          "name": "segmen_pbjt",
+          "type": "segmen_pbjt",
+          "typeSchema": "public",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "kapasitas": {
+          "name": "kapasitas",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "jam_buka": {
+          "name": "jam_buka",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "jam_tutup": {
+          "name": "jam_tutup",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "estimasi_omzet": {
+          "name": "estimasi_omzet",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "atribut_tambahan": {
+          "name": "atribut_tambahan",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "created_at": {
+          "name": "created_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "now()"
+        },
+        "updated_at": {
+          "name": "updated_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "now()"
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "objek_pbjt_objek_id_objek_pajak_daerah_id_fk": {
+          "name": "objek_pbjt_objek_id_objek_pajak_daerah_id_fk",
+          "tableFrom": "objek_pbjt",
+          "tableTo": "objek_pajak_daerah",
+          "columnsFrom": [
+            "objek_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "no action",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {
+        "objek_pbjt_objek_id_unique": {
+          "name": "objek_pbjt_objek_id_unique",
+          "nullsNotDistinct": false,
+          "columns": [
+            "objek_id"
+          ]
+        }
+      }
+    },
+    "public.audit_log": {
+      "name": "audit_log",
+      "schema": "",
+      "columns": {
+        "id": {
+          "name": "id",
+          "type": "text",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "action": {
+          "name": "action",
+          "type": "audit_action",
+          "typeSchema": "public",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "entity_type": {
+          "name": "entity_type",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "entity_id": {
+          "name": "entity_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "old_value": {
+          "name": "old_value",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "new_value": {
+          "name": "new_value",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "performed_by": {
+          "name": "performed_by",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "device_id": {
+          "name": "device_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "created_at": {
+          "name": "created_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "now()"
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "audit_log_performed_by_users_id_fk": {
+          "name": "audit_log_performed_by_users_id_fk",
+          "tableFrom": "audit_log",
+          "tableTo": "users",
+          "columnsFrom": [
+            "performed_by"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "no action",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {}
+    },
+    "public.riwayat_status_objek": {
+      "name": "riwayat_status_objek",
+      "schema": "",
+      "columns": {
+        "id": {
+          "name": "id",
+          "type": "text",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "objek_id": {
+          "name": "objek_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "status_lama": {
+          "name": "status_lama",
+          "type": "objek_status",
+          "typeSchema": "public",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "status_baru": {
+          "name": "status_baru",
+          "type": "objek_status",
+          "typeSchema": "public",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "alasan": {
+          "name": "alasan",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "diubah_oleh": {
+          "name": "diubah_oleh",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "diubah_pada": {
+          "name": "diubah_pada",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "now()"
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "riwayat_status_objek_objek_id_objek_pajak_daerah_id_fk": {
+          "name": "riwayat_status_objek_objek_id_objek_pajak_daerah_id_fk",
+          "tableFrom": "riwayat_status_objek",
+          "tableTo": "objek_pajak_daerah",
+          "columnsFrom": [
+            "objek_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "no action",
+          "onUpdate": "no action"
+        },
+        "riwayat_status_objek_diubah_oleh_users_id_fk": {
+          "name": "riwayat_status_objek_diubah_oleh_users_id_fk",
+          "tableFrom": "riwayat_status_objek",
+          "tableTo": "users",
+          "columnsFrom": [
+            "diubah_oleh"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "no action",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {}
+    },
+    "public.riwayat_status_wp": {
+      "name": "riwayat_status_wp",
+      "schema": "",
+      "columns": {
+        "id": {
+          "name": "id",
+          "type": "text",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "wp_id": {
+          "name": "wp_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "status_lama": {
+          "name": "status_lama",
+          "type": "wp_status",
+          "typeSchema": "public",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "status_baru": {
+          "name": "status_baru",
+          "type": "wp_status",
+          "typeSchema": "public",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "alasan": {
+          "name": "alasan",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "diubah_oleh": {
+          "name": "diubah_oleh",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "diubah_pada": {
+          "name": "diubah_pada",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "now()"
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "riwayat_status_wp_wp_id_wp_daerah_id_fk": {
+          "name": "riwayat_status_wp_wp_id_wp_daerah_id_fk",
+          "tableFrom": "riwayat_status_wp",
+          "tableTo": "wp_daerah",
+          "columnsFrom": [
+            "wp_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "no action",
+          "onUpdate": "no action"
+        },
+        "riwayat_status_wp_diubah_oleh_users_id_fk": {
+          "name": "riwayat_status_wp_diubah_oleh_users_id_fk",
+          "tableFrom": "riwayat_status_wp",
+          "tableTo": "users",
+          "columnsFrom": [
+            "diubah_oleh"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "no action",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {}
+    },
+    "public.sync_checkpoint": {
+      "name": "sync_checkpoint",
+      "schema": "",
+      "columns": {
+        "id": {
+          "name": "id",
+          "type": "text",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "user_id": {
+          "name": "user_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "device_id": {
+          "name": "device_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "entity_type": {
+          "name": "entity_type",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "last_sync_at": {
+          "name": "last_sync_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "updated_at": {
+          "name": "updated_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "now()"
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "sync_checkpoint_user_id_users_id_fk": {
+          "name": "sync_checkpoint_user_id_users_id_fk",
+          "tableFrom": "sync_checkpoint",
+          "tableTo": "users",
+          "columnsFrom": [
+            "user_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "no action",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {}
+    },
+    "public.sync_conflict_log": {
+      "name": "sync_conflict_log",
+      "schema": "",
+      "columns": {
+        "id": {
+          "name": "id",
+          "type": "text",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "entity_type": {
+          "name": "entity_type",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "entity_id": {
+          "name": "entity_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "conflict_type": {
+          "name": "conflict_type",
+          "type": "conflict_type",
+          "typeSchema": "public",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "resolution": {
+          "name": "resolution",
+          "type": "conflict_resolution",
+          "typeSchema": "public",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "server_version": {
+          "name": "server_version",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "client_version": {
+          "name": "client_version",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "device_id": {
+          "name": "device_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "pushed_by": {
+          "name": "pushed_by",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "occurred_at": {
+          "name": "occurred_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "now()"
+        },
+        "needs_review": {
+          "name": "needs_review",
+          "type": "boolean",
+          "primaryKey": false,
+          "notNull": true,
+          "default": true
+        },
+        "reviewed_by": {
+          "name": "reviewed_by",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "reviewed_at": {
+          "name": "reviewed_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "review_note": {
+          "name": "review_note",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        }
+      },
+      "indexes": {
+        "idx_conflict_needs_review": {
+          "name": "idx_conflict_needs_review",
+          "columns": [
+            "needs_review"
+          ],
+          "isUnique": false
+        },
+        "idx_conflict_entity_type": {
+          "name": "idx_conflict_entity_type",
+          "columns": [
+            "entity_type"
+          ],
+          "isUnique": false
+        }
+      },
+      "foreignKeys": {
+        "sync_conflict_log_pushed_by_users_id_fk": {
+          "name": "sync_conflict_log_pushed_by_users_id_fk",
+          "tableFrom": "sync_conflict_log",
+          "tableTo": "users",
+          "columnsFrom": [
+            "pushed_by"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "no action",
+          "onUpdate": "no action"
+        },
+        "sync_conflict_log_reviewed_by_users_id_fk": {
+          "name": "sync_conflict_log_reviewed_by_users_id_fk",
+          "tableFrom": "sync_conflict_log",
+          "tableTo": "users",
+          "columnsFrom": [
+            "reviewed_by"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "no action",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {}
+    },
+    "public.user_wilayah_assignment": {
+      "name": "user_wilayah_assignment",
+      "schema": "",
+      "columns": {
+        "id": {
+          "name": "id",
+          "type": "text",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "user_id": {
+          "name": "user_id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "kode_wilayah": {
+          "name": "kode_wilayah",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "active": {
+          "name": "active",
+          "type": "boolean",
+          "primaryKey": false,
+          "notNull": true,
+          "default": true
+        },
+        "assigned_by": {
+          "name": "assigned_by",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "assigned_at": {
+          "name": "assigned_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "now()"
+        },
+        "deactivated_at": {
+          "name": "deactivated_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": false
+        }
+      },
+      "indexes": {
+        "idx_uwilayah_user_id": {
+          "name": "idx_uwilayah_user_id",
+          "columns": [
+            "user_id"
+          ],
+          "isUnique": false
+        },
+        "idx_uwilayah_kode_wilayah": {
+          "name": "idx_uwilayah_kode_wilayah",
+          "columns": [
+            "kode_wilayah"
+          ],
+          "isUnique": false
+        },
+        "idx_uwilayah_active": {
+          "name": "idx_uwilayah_active",
+          "columns": [
+            "active"
+          ],
+          "isUnique": false
+        }
+      },
+      "foreignKeys": {
+        "user_wilayah_assignment_user_id_users_id_fk": {
+          "name": "user_wilayah_assignment_user_id_users_id_fk",
+          "tableFrom": "user_wilayah_assignment",
+          "tableTo": "users",
+          "columnsFrom": [
+            "user_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "no action",
+          "onUpdate": "no action"
+        },
+        "user_wilayah_assignment_kode_wilayah_ref_wilayah_kode_wilayah_fk": {
+          "name": "user_wilayah_assignment_kode_wilayah_ref_wilayah_kode_wilayah_fk",
+          "tableFrom": "user_wilayah_assignment",
+          "tableTo": "ref_wilayah",
+          "columnsFrom": [
+            "kode_wilayah"
+          ],
+          "columnsTo": [
+            "kode_wilayah"
+          ],
+          "onDelete": "no action",
+          "onUpdate": "no action"
+        },
+        "user_wilayah_assignment_assigned_by_users_id_fk": {
+          "name": "user_wilayah_assignment_assigned_by_users_id_fk",
+          "tableFrom": "user_wilayah_assignment",
+          "tableTo": "users",
+          "columnsFrom": [
+            "assigned_by"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "no action",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {}
+    }
+  },
+  "enums": {
+    "public.user_role": {
+      "name": "user_role",
+      "schema": "public",
+      "values": [
+        "SUPERADMIN",
+        "ADMIN_BAPENDA",
+        "SUPERVISOR",
+        "PETUGAS_LAPANGAN",
+        "OPERATOR_INTEGRASI"
+      ]
+    },
+    "public.user_status": {
+      "name": "user_status",
+      "schema": "public",
+      "values": [
+        "AKTIF",
+        "NONAKTIF"
+      ]
+    },
+    "public.wilayah_level": {
+      "name": "wilayah_level",
+      "schema": "public",
+      "values": [
+        "PROVINSI",
+        "KAB_KOTA",
+        "KECAMATAN",
+        "KELURAHAN"
+      ]
+    },
+    "public.jenis_wp": {
+      "name": "jenis_wp",
+      "schema": "public",
+      "values": [
+        "OP",
+        "BU",
+        "IP"
+      ]
+    },
+    "public.wp_status": {
+      "name": "wp_status",
+      "schema": "public",
+      "values": [
+        "AKTIF",
+        "NONAKTIF",
+        "BLOKIR",
+        "SENGKETA"
+      ]
+    },
+    "public.objek_status": {
+      "name": "objek_status",
+      "schema": "public",
+      "values": [
+        "AKTIF",
+        "NONAKTIF",
+        "SENGKETA",
+        "DITUTUP"
+      ]
+    },
+    "public.segmen_pbjt": {
+      "name": "segmen_pbjt",
+      "schema": "public",
+      "values": [
+        "MK",
+        "HT",
+        "HB",
+        "PK",
+        "LS"
+      ]
+    },
+    "public.audit_action": {
+      "name": "audit_action",
+      "schema": "public",
+      "values": [
+        "CREATE",
+        "UPDATE",
+        "DELETE"
+      ]
+    },
+    "public.conflict_resolution": {
+      "name": "conflict_resolution",
+      "schema": "public",
+      "values": [
+        "LWW_SERVER",
+        "LWW_CLIENT",
+        "MERGED",
+        "REJECTED"
+      ]
+    },
+    "public.conflict_type": {
+      "name": "conflict_type",
+      "schema": "public",
+      "values": [
+        "CONCURRENT_UPDATE",
+        "UPDATE_AFTER_DELETE",
+        "CLOCK_SKEW"
+      ]
+    }
+  },
+  "schemas": {},
+  "_meta": {
+    "columns": {},
+    "schemas": {},
+    "tables": {}
+  }
+}

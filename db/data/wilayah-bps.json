@@ -1,0 +1,128 @@
+{
+  "wilayah": [
+    {
+      "kode": "16",
+      "nama": "Sumatera Selatan",
+      "level": 1,
+      "kode_induk": null
+    },
+    {
+      "kode": "16.09",
+      "nama": "Kabupaten Ogan Komering Ulu Selatan",
+      "level": 2,
+      "kode_induk": "16"
+    },
+    {
+      "kode": "16.09.01",
+      "nama": "Muaradua",
+      "level": 3,
+      "kode_induk": "16.09",
+      "centroid_lat": -4.6853,
+      "centroid_lng": 104.0924
+    },
+    {
+      "kode": "16.09.01.2001",
+      "nama": "Batu Belang Jaya",
+      "level": 4,
+      "kode_induk": "16.09.01",
+      "centroid_lat": -4.6720,
+      "centroid_lng": 104.1030
+    },
+    {
+      "kode": "16.09.01.2002",
+      "nama": "Kuripan I",
+      "level": 4,
+      "kode_induk": "16.09.01",
+      "centroid_lat": -4.6790,
+      "centroid_lng": 104.1080
+    },
+    {
+      "kode": "16.09.01.1003",
+      "nama": "Pasar Muaradua",
+      "level": 4,
+      "kode_induk": "16.09.01",
+      "centroid_lat": -4.6865,
+      "centroid_lng": 104.0980
+    },
+    {
+      "kode": "16.09.01.1004",
+      "nama": "Bumi Agung",
+      "level": 4,
+      "kode_induk": "16.09.01",
+      "centroid_lat": -4.6950,
+      "centroid_lng": 104.0910
+    },
+    {
+      "kode": "16.09.02",
+      "nama": "Pulau Beringin",
+      "level": 3,
+      "kode_induk": "16.09",
+      "centroid_lat": -4.8150,
+      "centroid_lng": 103.9680
+    },
+    {
+      "kode": "16.09.02.2001",
+      "nama": "Pulau Beringin",
+      "level": 4,
+      "kode_induk": "16.09.02",
+      "centroid_lat": -4.8140,
+      "centroid_lng": 103.9670
+    },
+    {
+      "kode": "16.09.02.2002",
+      "nama": "Sipang",
+      "level": 4,
+      "kode_induk": "16.09.02",
+      "centroid_lat": -4.8050,
+      "centroid_lng": 103.9720
+    },
+    {
+      "kode": "16.09.03",
+      "nama": "Banding Agung",
+      "level": 3,
+      "kode_induk": "16.09",
+      "centroid_lat": -4.8700,
+      "centroid_lng": 103.9210
+    },
+    {
+      "kode": "16.09.03.2001",
+      "nama": "Banding Agung",
+      "level": 4,
+      "kode_induk": "16.09.03",
+      "centroid_lat": -4.8680,
+      "centroid_lng": 103.9200
+    },
+    {
+      "kode": "16.09.03.2002",
+      "nama": "Tengah",
+      "level": 4,
+      "kode_induk": "16.09.03",
+      "centroid_lat": -4.8750,
+      "centroid_lng": 103.9150
+    },
+    {
+      "kode": "16.09.04",
+      "nama": "Muaradua Kisam",
+      "level": 3,
+      "kode_induk": "16.09",
+      "centroid_lat": -4.7320,
+      "centroid_lng": 103.9140
+    },
+    {
+      "kode": "16.09.04.2001",
+      "nama": "Muaradua Kisam",
+      "level": 4,
+      "kode_induk": "16.09.04",
+      "centroid_lat": -4.7310,
+      "centroid_lng": 103.9130
+    },
+    {
+      "kode": "16.09.04.2002",
+      "nama": "Sugihan",
+      "level": 4,
+      "kode_induk": "16.09.04",
+      "centroid_lat": -4.7210,
+      "centroid_lng": 103.9050
+    }
+  ]
+}

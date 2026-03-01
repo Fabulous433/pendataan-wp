@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+bun.lockb
+
+# Build outputs
+dist/
+.vite/
+build/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Uploads
+uploads/
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/settings.json
+.idea/
+
+# Bun cache
+.bun/
+
+# Drizzle
+db/migrations/*.sql
+!db/migrations/.gitkeep
+
+# Test coverage
+coverage/
